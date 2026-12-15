@@ -1,0 +1,41 @@
+{
+  "rule": "Strict II and III with cruise IDs. Entire cruise groups held out.",
+  "seed": 20261214,
+  "train_development_use": "Grouped cross-validation on training cruises only",
+  "held_out_cruises": [
+    "apr03atl",
+    "cal0001",
+    "i8si9n",
+    "lmg0402",
+    "pb102",
+    "pb108",
+    "pb110",
+    "pb117",
+    "pb130",
+    "pb132",
+    "pb140",
+    "rb-01-02"
+  ],
+  "counts": {
+    "train_dev": {
+      "records": 184,
+      "cruises": 49,
+      "II": 107,
+      "III": 77,
+      "NOMAD_II": 97,
+      "NOMAD_III": 71,
+      "WH_II": 10,
+      "WH_III": 6
+    },
+    "test": {
+      "records": 46,
+      "cruises": 12,
+      "II": 27,
+      "III": 19,
+      "NOMAD_II": 25,
+      "NOMAD_III": 17,
+      "WH_II": 2,
+      "WH_III": 2
+    }
+  }
+}

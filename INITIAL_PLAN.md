@@ -4,7 +4,7 @@ Use `input_image.jpg`, the supplied photograph of a turtle on sand, as the first
 
 ## 1. Prepare the optical data and the evaluation split
 
-At implementation time, copy the existing unified table and its metadata from `../datasets/combined_optics/masked/optics_masked.csv` and `optics_masked_metadata.json` into the project. Record file hashes, units and wavelength order. The archive contains 776 records. For the first evaluation, select strict Type II and III records with a known cruise. Count eligible records, cruises and observed wavelengths per type before deciding the split. Reserve entire cruises for testing and keep all related records together. If too few cruises remain for a separate validation set, use grouped cross-validation on the development cruises. Fit scaling using training records only.
+Use the project snapshot in `data/combined_optics/masked/optics_masked.csv`. Its companion `optics_masked_metadata.json` documents the wavelengths and mask rules. The snapshot hashes are in `data/combined_optics/SHA256.csv`. The archive contains 776 records. The first CVAE pool contains 230 strict Type II/III records with cruise IDs across 61 distinct cruise groups. `data/initial_cvae_split.csv` reserves 46 records from 12 complete cruises for testing. The remaining 184 records from 49 cruises form the training and development pool. Use grouped cross-validation within that pool for model selection, keeping each cruise intact. Fit scaling on the training cruises of each fold only. The split counts and held-out cruise names are in `data/initial_cvae_split_summary.json`.
 
 ## 2. Train the absorption CVAE
 

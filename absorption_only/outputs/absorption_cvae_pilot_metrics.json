@@ -1,0 +1,55 @@
+{
+  "seed": 20261214,
+  "samples": {
+    "train": 155,
+    "validation": 29,
+    "test": 46
+  },
+  "cruises": {
+    "train": 39,
+    "validation": 10,
+    "test": 12
+  },
+  "best_epoch": 157,
+  "wavelengths_nm": [
+    405,
+    411,
+    412,
+    440,
+    443,
+    455,
+    465,
+    488,
+    489,
+    510,
+    520,
+    530,
+    550,
+    555,
+    560,
+    565,
+    570,
+    590,
+    619,
+    625,
+    630,
+    650,
+    665,
+    670,
+    676,
+    683
+  ],
+  "excluded_sparse_wavelengths_nm": [
+    532,
+    715
+  ],
+  "minimum_training_band_count": 14,
+  "normalized_log_mse": {
+    "validation_cvae_mean_latent": 0.02535725012421608,
+    "validation_global_mean_baseline": 0.42855188250541687,
+    "validation_type_mean_baseline": 0.3712969124317169,
+    "test_cvae_mean_latent": 0.053143709897994995,
+    "test_global_mean_baseline": 0.5601357221603394,
+    "test_type_mean_baseline": 0.47433796525001526
+  }
+}

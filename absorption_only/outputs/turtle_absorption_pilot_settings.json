@@ -1,0 +1,17 @@
+{
+  "camera_target_distance_m": 1,
+  "depths_m": [
+    1,
+    5,
+    10
+  ],
+  "scattering_rgb_m_inverse": [
+    0.153,
+    0.173,
+    0.183
+  ],
+  "phase_g": 0.9,
+  "light": "point at (0, depth, 2), intensity 8*(depth^2+4) to compensate geometric spreading",
+  "latent_draw": 0,
+  "spectral_approximation": "RGB wavelengths 650, 550, 450 nm"
+}

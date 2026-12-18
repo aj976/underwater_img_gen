@@ -1,0 +1,30 @@
+{
+  "frozen_source_without_nomad": {
+    "scattering_training_records": {
+      "Williamson-Hollins": {
+        "II": 10,
+        "III": 6
+      },
+      "NOMAD": {
+        "II": 0,
+        "III": 0
+      }
+    },
+    "steps": 200
+  },
+  "frozen_source_with_nomad": {
+    "scattering_training_records": {
+      "Williamson-Hollins": {
+        "II": 10,
+        "III": 6
+      },
+      "NOMAD": {
+        "II": 10,
+        "III": 23
+      }
+    },
+    "steps": 200
+  },
+  "absorption_source_sha256": "7dd5d5183d3ac6a7c7a3dbd79551c4d4b07ed8af626ceaecd56fedb2055b6aca",
+  "dataset_sha256": "c4902c0761a30b062988a87322f38fab4700b4d555601ab59239b77dad607bf7"
+}

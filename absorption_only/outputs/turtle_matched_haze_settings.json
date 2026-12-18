@@ -1,0 +1,88 @@
+{
+  "shared_scattering_rgb_per_m": [
+    0.153,
+    0.173,
+    0.183
+  ],
+  "absorption": "Saved CVAE draw 0 for each type, evaluated at 650/550/450 nm",
+  "lighting": "Same 4 m by 4 m Mitsuba panel and geometry for direct calibration and full renders",
+  "calibration_samples_per_pixel": 512,
+  "full_mitsuba_samples_per_pixel": 1024,
+  "equation_variant": "Equation 18/19 veil using white-target calibrated E(d) and Mitsuba direct component",
+  "roi_xy_bounds": [
+    365,
+    210,
+    410,
+    240
+  ],
+  "roi_linear_rgb": {
+    "II_5m": {
+      "direct_rgb_mean": [
+        0.04539593309164047,
+        0.2235434353351593,
+        0.19905278086662292
+      ],
+      "equation_veil_rgb_mean": [
+        0.011002382166662326,
+        0.06335645762447976,
+        0.06798959392261357
+      ],
+      "mitsuba_minus_direct_rgb_mean": [
+        0.07422397285699844,
+        0.464678019285202,
+        0.45595264434814453
+      ]
+    },
+    "III_5m": {
+      "direct_rgb_mean": [
+        0.03643813356757164,
+        0.16705498099327087,
+        0.08445635437965393
+      ],
+      "equation_veil_rgb_mean": [
+        0.008993227638013914,
+        0.0484616603356316,
+        0.030942712632567104
+      ],
+      "mitsuba_minus_direct_rgb_mean": [
+        0.05904217064380646,
+        0.3424105644226074,
+        0.18816280364990234
+      ]
+    },
+    "II_10m": {
+      "direct_rgb_mean": [
+        0.0007158290245570242,
+        0.012163533829152584,
+        0.010948880575597286
+      ],
+      "equation_veil_rgb_mean": [
+        0.00017341446119147505,
+        0.0034473136904540833,
+        0.0037400165052278796
+      ],
+      "mitsuba_minus_direct_rgb_mean": [
+        0.0032618974801152945,
+        0.08026454597711563,
+        0.08292420208454132
+      ]
+    },
+    "III_10m": {
+      "direct_rgb_mean": [
+        0.00048533023800700903,
+        0.00730626517906785,
+        0.0025161595549434423
+      ],
+      "equation_veil_rgb_mean": [
+        0.000119909797464181,
+        0.002122794576257973,
+        0.0009233337261920191
+      ],
+      "mitsuba_minus_direct_rgb_mean": [
+        0.0022075739689171314,
+        0.0475308783352375,
+        0.01808278262615204
+      ]
+    }
+  }
+}

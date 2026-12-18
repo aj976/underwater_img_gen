@@ -1,0 +1,194 @@
+{
+  "counts": {
+    "train": 155,
+    "validation": 29,
+    "test": 46
+  },
+  "trials": {
+    "trial_1": {
+      "width": 48,
+      "seed": 20261214,
+      "mean_weight": 0.5,
+      "epoch": 113,
+      "validation_mae": 0.00245939614251256
+    },
+    "trial_2": {
+      "width": 80,
+      "seed": 20261215,
+      "mean_weight": 0.5,
+      "epoch": 270,
+      "validation_mae": 0.001719268737360835
+    },
+    "trial_3": {
+      "width": 112,
+      "seed": 20261216,
+      "mean_weight": 0.5,
+      "epoch": 262,
+      "validation_mae": 0.0015990660758689046
+    },
+    "trial_4": {
+      "width": 48,
+      "seed": 20261217,
+      "mean_weight": 0.85,
+      "epoch": 208,
+      "validation_mae": 0.001641605980694294
+    },
+    "trial_5": {
+      "width": 80,
+      "seed": 20261218,
+      "mean_weight": 0.85,
+      "epoch": 219,
+      "validation_mae": 0.0016504975501447916
+    },
+    "trial_6": {
+      "width": 112,
+      "seed": 20261219,
+      "mean_weight": 0.85,
+      "epoch": 146,
+      "validation_mae": 0.001775271026417613
+    },
+    "trial_7": {
+      "width": 80,
+      "seed": 20261220,
+      "mean_weight": 0.5,
+      "epoch": 181,
+      "validation_mae": 0.0016983490204438567
+    },
+    "trial_8": {
+      "width": 112,
+      "seed": 20261221,
+      "mean_weight": 0.85,
+      "epoch": 241,
+      "validation_mae": 0.0017054465133696795
+    }
+  },
+  "options": {
+    "saved_baseline": [
+      "saved_baseline"
+    ],
+    "best_single_trial": [
+      "trial_3"
+    ],
+    "ensemble_2": [
+      "trial_3",
+      "trial_4"
+    ],
+    "ensemble_2_with_baseline": [
+      "saved_baseline",
+      "trial_3",
+      "trial_4"
+    ],
+    "ensemble_3": [
+      "trial_3",
+      "trial_4",
+      "trial_5"
+    ],
+    "ensemble_3_with_baseline": [
+      "saved_baseline",
+      "trial_3",
+      "trial_4",
+      "trial_5"
+    ],
+    "ensemble_5": [
+      "trial_3",
+      "trial_4",
+      "trial_5",
+      "trial_7",
+      "trial_8"
+    ],
+    "ensemble_5_with_baseline": [
+      "saved_baseline",
+      "trial_3",
+      "trial_4",
+      "trial_5",
+      "trial_7",
+      "trial_8"
+    ],
+    "ensemble_8": [
+      "trial_3",
+      "trial_4",
+      "trial_5",
+      "trial_7",
+      "trial_8",
+      "trial_2",
+      "trial_6",
+      "trial_1"
+    ],
+    "ensemble_8_with_baseline": [
+      "saved_baseline",
+      "trial_3",
+      "trial_4",
+      "trial_5",
+      "trial_7",
+      "trial_8",
+      "trial_2",
+      "trial_6",
+      "trial_1"
+    ]
+  },
+  "validation": {
+    "saved_baseline": {
+      "mae": 0.0023522363044321537,
+      "rmse": 0.003998067695647478,
+      "normalized_log_mse": 0.013247190043330193
+    },
+    "best_single_trial": {
+      "mae": 0.0015990660758689046,
+      "rmse": 0.0026312454137951136,
+      "normalized_log_mse": 0.007285937201231718
+    },
+    "ensemble_2": {
+      "mae": 0.0015382550191134214,
+      "rmse": 0.0024759089574217796,
+      "normalized_log_mse": 0.007837138138711452
+    },
+    "ensemble_2_with_baseline": {
+      "mae": 0.0016809673979878426,
+      "rmse": 0.0027678515762090683,
+      "normalized_log_mse": 0.008481916971504688
+    },
+    "ensemble_3": {
+      "mae": 0.0015388301108032465,
+      "rmse": 0.0025224557612091303,
+      "normalized_log_mse": 0.0077073718421161175
+    },
+    "ensemble_3_with_baseline": {
+      "mae": 0.0016301822615787387,
+      "rmse": 0.0026849377900362015,
+      "normalized_log_mse": 0.008073917590081692
+    },
+    "ensemble_5": {
+      "mae": 0.0015204366063699126,
+      "rmse": 0.0024026513565331697,
+      "normalized_log_mse": 0.008004005998373032
+    },
+    "ensemble_5_with_baseline": {
+      "mae": 0.0015764884883537889,
+      "rmse": 0.002497301669791341,
+      "normalized_log_mse": 0.008150610141456127
+    },
+    "ensemble_8": {
+      "mae": 0.0015937676653265953,
+      "rmse": 0.0024596487637609243,
+      "normalized_log_mse": 0.008640567772090435
+    },
+    "ensemble_8_with_baseline": {
+      "mae": 0.0016367909265682101,
+      "rmse": 0.002539567183703184,
+      "normalized_log_mse": 0.008728216402232647
+    }
+  },
+  "selected": "ensemble_5",
+  "test": {
+    "saved_baseline": {
+      "mae": 0.0030981136951595545,
+      "rmse": 0.0073716845363378525,
+      "normalized_log_mse": 0.02678719349205494
+    },
+    "ensemble_5": {
+      "mae": 0.0019124497193843126,
+      "rmse": 0.005530943628400564,
+      "normalized_log_mse": 0.02313503995537758
+    }
+  }
+}

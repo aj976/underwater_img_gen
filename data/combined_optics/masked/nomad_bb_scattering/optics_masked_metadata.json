@@ -1,0 +1,428 @@
+{
+  "source_file": "optics_masked.csv",
+  "source_sha256": "2bb27be18274d1bf990e31fc7a9e56b3778ba6e5a208f04fd3284220e38c32f3",
+  "records": 776,
+  "type_order": [
+    "I",
+    "IA",
+    "IB",
+    "II",
+    "III",
+    "1C",
+    "3C",
+    "5C",
+    "7C",
+    "9C"
+  ],
+  "wavelengths_nm": {
+    "a": [
+      405,
+      411,
+      412,
+      440,
+      443,
+      455,
+      465,
+      488,
+      489,
+      510,
+      520,
+      530,
+      532,
+      550,
+      555,
+      560,
+      565,
+      570,
+      590,
+      619,
+      625,
+      630,
+      650,
+      665,
+      670,
+      676,
+      683,
+      715
+    ],
+    "kd": [
+      313,
+      320,
+      340,
+      356,
+      376,
+      380,
+      395,
+      405,
+      411,
+      412,
+      443,
+      446,
+      455,
+      465,
+      489,
+      490,
+      491,
+      509,
+      510,
+      520,
+      530,
+      532,
+      550,
+      554,
+      555,
+      560,
+      562,
+      565,
+      570,
+      589,
+      590,
+      592,
+      619,
+      625,
+      642,
+      665,
+      670,
+      683,
+      700,
+      710
+    ],
+    "bb": [
+      405,
+      411,
+      443,
+      455,
+      465,
+      489,
+      510,
+      520,
+      530,
+      550,
+      555,
+      560,
+      565,
+      570,
+      590,
+      619,
+      625,
+      665,
+      670,
+      683
+    ],
+    "bbr": [
+      420,
+      442,
+      470,
+      488,
+      510,
+      514,
+      532,
+      550,
+      555,
+      589,
+      620,
+      671,
+      676,
+      870
+    ],
+    "ap": [
+      405,
+      411,
+      443,
+      455,
+      465,
+      489,
+      510,
+      520,
+      530,
+      550,
+      555,
+      560,
+      565,
+      570,
+      590,
+      619,
+      625,
+      665,
+      670,
+      683
+    ],
+    "ad": [
+      405,
+      411,
+      443,
+      455,
+      465,
+      489,
+      510,
+      520,
+      530,
+      550,
+      555,
+      560,
+      565,
+      570,
+      590,
+      619,
+      625,
+      665,
+      670,
+      683
+    ],
+    "ag": [
+      405,
+      411,
+      443,
+      455,
+      465,
+      489,
+      510,
+      520,
+      530,
+      550,
+      555,
+      560,
+      565,
+      570,
+      590,
+      619,
+      625,
+      665,
+      670,
+      683
+    ],
+    "b": [
+      412,
+      440,
+      488,
+      510,
+      532,
+      555,
+      630,
+      650,
+      676,
+      715
+    ],
+    "s": [
+      412,
+      420,
+      440,
+      442,
+      450,
+      470,
+      488,
+      510,
+      514,
+      532,
+      550,
+      555,
+      589,
+      620,
+      630,
+      650,
+      671,
+      676,
+      715,
+      870
+    ]
+  },
+  "valid_cells_by_family": {
+    "a": {
+      "bands": 28,
+      "valid_cells": 13817
+    },
+    "kd": {
+      "bands": 40,
+      "valid_cells": 6482
+    },
+    "bb": {
+      "bands": 20,
+      "valid_cells": 1720
+    },
+    "bbr": {
+      "bands": 14,
+      "valid_cells": 455
+    },
+    "ap": {
+      "bands": 20,
+      "valid_cells": 12851
+    },
+    "ad": {
+      "bands": 20,
+      "valid_cells": 12687
+    },
+    "ag": {
+      "bands": 20,
+      "valid_cells": 12870
+    },
+    "b": {
+      "bands": 10,
+      "valid_cells": 1040
+    },
+    "s": {
+      "bands": 20,
+      "valid_cells": 2001
+    }
+  },
+  "mask_rule": "mask_familyWavelength=1 only for finite positive values; all other numeric spectral cells are zero placeholders with mask=0.",
+  "scattering_rule": "NOMAD s is original bbr used as total scattering by experiment convention. Williamson & Hollins s retains campaign total scattering.",
+  "s_origin": "nomad_bbr_native, nomad_bbr_interpolated, campaign_native, campaign_interpolated, missing",
+  "omitted_fields": [
+    "campaign_time",
+    "day",
+    "hour",
+    "latitude",
+    "longitude",
+    "minute",
+    "month",
+    "second",
+    "year"
+  ],
+  "cvae_use": "mask_s_target marks native original NOMAD bbr and existing W&H campaign targets. mask_s also includes interpolated NOMAD display anchors.",
+  "coverage": [
+    {
+      "source": "NOMAD",
+      "jerlov_type": "1C",
+      "rows": 36,
+      "rows_with_targets": 9,
+      "target_cells": 46,
+      "usable_cells": 73
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "3C",
+      "rows": 15,
+      "rows_with_targets": 4,
+      "target_cells": 20,
+      "usable_cells": 32
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "5C",
+      "rows": 13,
+      "rows_with_targets": 0,
+      "target_cells": 0,
+      "usable_cells": 0
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "7C",
+      "rows": 57,
+      "rows_with_targets": 0,
+      "target_cells": 0,
+      "usable_cells": 0
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "9C",
+      "rows": 92,
+      "rows_with_targets": 0,
+      "target_cells": 0,
+      "usable_cells": 0
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "I",
+      "rows": 19,
+      "rows_with_targets": 0,
+      "target_cells": 0,
+      "usable_cells": 0
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "IA",
+      "rows": 54,
+      "rows_with_targets": 0,
+      "target_cells": 0,
+      "usable_cells": 0
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "IB",
+      "rows": 96,
+      "rows_with_targets": 3,
+      "target_cells": 18,
+      "usable_cells": 27
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "II",
+      "rows": 153,
+      "rows_with_targets": 32,
+      "target_cells": 175,
+      "usable_cells": 271
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "III",
+      "rows": 116,
+      "rows_with_targets": 38,
+      "target_cells": 196,
+      "usable_cells": 310
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "1C",
+      "rows": 24,
+      "rows_with_targets": 24,
+      "target_cells": 256,
+      "usable_cells": 256
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "3C",
+      "rows": 25,
+      "rows_with_targets": 25,
+      "target_cells": 274,
+      "usable_cells": 274
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "5C",
+      "rows": 5,
+      "rows_with_targets": 5,
+      "target_cells": 55,
+      "usable_cells": 55
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "7C",
+      "rows": 1,
+      "rows_with_targets": 1,
+      "target_cells": 11,
+      "usable_cells": 11
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "IA",
+      "rows": 1,
+      "rows_with_targets": 1,
+      "target_cells": 10,
+      "usable_cells": 10
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "IB",
+      "rows": 3,
+      "rows_with_targets": 3,
+      "target_cells": 28,
+      "usable_cells": 28
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "II",
+      "rows": 22,
+      "rows_with_targets": 22,
+      "target_cells": 207,
+      "usable_cells": 207
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "III",
+      "rows": 44,
+      "rows_with_targets": 44,
+      "target_cells": 447,
+      "usable_cells": 447
+    }
+  ]
+}

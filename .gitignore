@@ -8,3 +8,20 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+
+# Generated render outputs
+absorption_only/outputs/**/*.npy
+absorption_only/outputs/**/*.png
+absorption_only/outputs/turtle_surface_depth/metre_series/*.zip
+absorption_scattering/**/results/**/*.npy
+absorption_scattering/**/results/**/*.png
+absorption_scattering/unreal_turtle_comparison/spectral_subjects/editor/frames/
+absorption_scattering/unreal_turtle_comparison/spectral_subjects/editor/frames_bound/
+absorption_scattering/unreal_turtle_comparison/spectral_subjects/output/
+absorption_scattering/unreal_turtle_comparison/spectral_subjects/editor/*.log
+
+# Unreal Engine generated files
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/

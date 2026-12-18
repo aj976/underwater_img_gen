@@ -1,0 +1,9 @@
+{
+  "FileVersion": 3,
+  "Category": "Research",
+  "Description": "Matched flat turtle optics comparison",
+  "Plugins": [
+    {"Name": "PythonScriptPlugin", "Enabled": true},
+    {"Name": "EditorScriptingUtilities", "Enabled": true}
+  ]
+}

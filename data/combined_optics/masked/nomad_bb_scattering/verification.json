@@ -1,0 +1,175 @@
+{
+  "nomad_seawifs_v1.3_2005262": {
+    "records": 292,
+    "fields": 169,
+    "cells_checked": 49348,
+    "missing_to_blank": 26174
+  },
+  "nomad_seabass_v2.a_2008200": {
+    "records": 4459,
+    "fields": 217,
+    "cells_checked": 967603,
+    "missing_to_blank": 675645
+  },
+  "rows": 776,
+  "columns": 462,
+  "spectral_value_mask_checks": 148992,
+  "native_source_checks": 133472,
+  "split_rows": 230,
+  "scattering_by_origin": {
+    "NOMAD|missing": 12307,
+    "NOMAD|nomad_bbr_native": 455,
+    "NOMAD|nomad_bbr_interpolated": 258,
+    "Williamson-Hollins|campaign_native": 1040,
+    "Williamson-Hollins|missing": 1212,
+    "Williamson-Hollins|campaign_interpolated": 248
+  },
+  "errors": {},
+  "examples": {},
+  "coverage": [
+    {
+      "source": "NOMAD",
+      "jerlov_type": "1C",
+      "rows": 36,
+      "rows_with_targets": 9,
+      "target_cells": 46,
+      "usable_cells": 73
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "3C",
+      "rows": 15,
+      "rows_with_targets": 4,
+      "target_cells": 20,
+      "usable_cells": 32
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "5C",
+      "rows": 13,
+      "rows_with_targets": 0,
+      "target_cells": 0,
+      "usable_cells": 0
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "7C",
+      "rows": 57,
+      "rows_with_targets": 0,
+      "target_cells": 0,
+      "usable_cells": 0
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "9C",
+      "rows": 92,
+      "rows_with_targets": 0,
+      "target_cells": 0,
+      "usable_cells": 0
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "I",
+      "rows": 19,
+      "rows_with_targets": 0,
+      "target_cells": 0,
+      "usable_cells": 0
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "IA",
+      "rows": 54,
+      "rows_with_targets": 0,
+      "target_cells": 0,
+      "usable_cells": 0
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "IB",
+      "rows": 96,
+      "rows_with_targets": 3,
+      "target_cells": 18,
+      "usable_cells": 27
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "II",
+      "rows": 153,
+      "rows_with_targets": 32,
+      "target_cells": 175,
+      "usable_cells": 271
+    },
+    {
+      "source": "NOMAD",
+      "jerlov_type": "III",
+      "rows": 116,
+      "rows_with_targets": 38,
+      "target_cells": 196,
+      "usable_cells": 310
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "1C",
+      "rows": 24,
+      "rows_with_targets": 24,
+      "target_cells": 256,
+      "usable_cells": 256
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "3C",
+      "rows": 25,
+      "rows_with_targets": 25,
+      "target_cells": 274,
+      "usable_cells": 274
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "5C",
+      "rows": 5,
+      "rows_with_targets": 5,
+      "target_cells": 55,
+      "usable_cells": 55
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "7C",
+      "rows": 1,
+      "rows_with_targets": 1,
+      "target_cells": 11,
+      "usable_cells": 11
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "IA",
+      "rows": 1,
+      "rows_with_targets": 1,
+      "target_cells": 10,
+      "usable_cells": 10
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "IB",
+      "rows": 3,
+      "rows_with_targets": 3,
+      "target_cells": 28,
+      "usable_cells": 28
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "II",
+      "rows": 22,
+      "rows_with_targets": 22,
+      "target_cells": 207,
+      "usable_cells": 207
+    },
+    {
+      "source": "Williamson-Hollins",
+      "jerlov_type": "III",
+      "rows": 44,
+      "rows_with_targets": 44,
+      "target_cells": 447,
+      "usable_cells": 447
+    }
+  ]
+}

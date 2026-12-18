@@ -23,15 +23,16 @@ def spectral(w, v):
     return {"type":"irregular", "wavelengths":",".join(map(str,w)),
             "values":",".join(map(str,v))}
 
-def scene(w, absorption, depth, *, surface_depth=False):
+def scene(w, absorption, depth, *, surface_depth=False, scattering=None, describe_only=False):
     texture = OUT / "texture.png"
     if not texture.is_file():
         with Image.open(ROOT.parent / "input_image.jpg") as photo:
             ImageOps.flip(photo.convert("RGB")).save(texture)
     # Pad outside the illuminated interval to keep the medium well defined.
-    knots=np.unique(np.r_[360, w, 450, 550, 650, 830])
+    sw, sv = scattering if scattering is not None else ([450,550,650],[.183,.173,.153])
+    knots=np.unique(np.r_[360, w, sw, 830])
     a=np.interp(knots,w,absorption)
-    s=np.interp(knots,[450,550,650],[.183,.173,.153])
+    s=np.interp(knots,sw,sv)
     # Dense samples ensure the interpolated albedo reproduces s/(a+s).
     dense=np.union1d(knots,np.arange(360,831))
     a=np.interp(dense,knots,a)
@@ -64,7 +65,7 @@ def scene(w, absorption, depth, *, surface_depth=False):
                 ([-100,-50,0],T.rotate([0,1,0],90),[100,50,1])]):
             description[f"wall_{idx}"]={"type":"rectangle","to_world":T.translate(center) @ rotation @ T.scale(extent),
                                         "bsdf":{"type":"diffuse","reflectance":0}}
-    return mi.load_dict(description)
+    return description if describe_only else mi.load_dict(description)
 
 def main():
     with (ROOT/"outputs/absorption_generated_spectra.csv").open() as f:

@@ -1,0 +1,92 @@
+[
+  {
+    "trial": "nomad_weak_1pct",
+    "campaign_loss_weight": 0.25,
+    "weak_weight": 0.0025,
+    "weak_training_by_type": {
+      "II": 83,
+      "III": 57
+    },
+    "scattering_waves": [
+      412,
+      440,
+      488,
+      510,
+      532,
+      555,
+      630,
+      650,
+      676,
+      715
+    ],
+    "epoch": 80,
+    "validation_absorption_mae": 0.0024001440033316612,
+    "validation_guard": 0.0024698481196537615,
+    "paired_training_ids": [
+      "WH:271.0",
+      "WH:272.0",
+      "WH:276.0",
+      "WH:282.0",
+      "WH:284.0",
+      "WH:286.0",
+      "WH:288.0",
+      "WH:296.0",
+      "WH:299.0",
+      "WH:2280.0",
+      "WH:275.0",
+      "WH:2264.0",
+      "WH:2321.0",
+      "WH:2322.0",
+      "WH:3058.0"
+    ],
+    "paired_training_by_type": {
+      "II": 10,
+      "III": 5
+    }
+  },
+  {
+    "trial": "nomad_weak_5pct",
+    "campaign_loss_weight": 0.25,
+    "weak_weight": 0.0125,
+    "weak_training_by_type": {
+      "II": 83,
+      "III": 57
+    },
+    "scattering_waves": [
+      412,
+      440,
+      488,
+      510,
+      532,
+      555,
+      630,
+      650,
+      676,
+      715
+    ],
+    "epoch": 80,
+    "validation_absorption_mae": 0.0023842270020395517,
+    "validation_guard": 0.0024698481196537615,
+    "paired_training_ids": [
+      "WH:271.0",
+      "WH:272.0",
+      "WH:276.0",
+      "WH:282.0",
+      "WH:284.0",
+      "WH:286.0",
+      "WH:288.0",
+      "WH:296.0",
+      "WH:299.0",
+      "WH:2280.0",
+      "WH:275.0",
+      "WH:2264.0",
+      "WH:2321.0",
+      "WH:2322.0",
+      "WH:3058.0"
+    ],
+    "paired_training_by_type": {
+      "II": 10,
+      "III": 5
+    }
+  }
+]

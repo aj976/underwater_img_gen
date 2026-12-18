@@ -1,0 +1,75 @@
+{
+  "case": "Type_III_10m_draw0",
+  "spp": 512,
+  "extinction_rgb_per_m": [
+    0.7207236213334169,
+    0.45586314564386354,
+    0.473580173614476
+  ],
+  "scattering_rgb_per_m": [
+    0.3680719797171158,
+    0.3510810458367345,
+    0.33065333311371536
+  ],
+  "measurements": {
+    "mitsuba_direct": {
+      "mean_luminance": 0.00021666584604554037,
+      "shell_luminance": 7.120021350478378e-06,
+      "sand_luminance": 0.0002380091301766875
+    },
+    "mitsuba_direct_plus_single_bounce": {
+      "mean_luminance": 0.0002627637305748244,
+      "shell_luminance": 0.00012263412856094286,
+      "sand_luminance": 0.0006698472968858111
+    },
+    "mitsuba_direct_plus_all_first_order": {
+      "mean_luminance": 0.001217644742340678,
+      "shell_luminance": 0.00013169333341129039,
+      "sand_luminance": 0.0016803341710618816
+    },
+    "mitsuba_depth_3": {
+      "mean_luminance": 0.0013800031502356465,
+      "shell_luminance": 0.00024126125507021145,
+      "sand_luminance": 0.0014914632165152558
+    },
+    "mitsuba_existing_depth_8": {
+      "mean_luminance": 0.022583960208339915,
+      "shell_luminance": 0.004794765968127474,
+      "sand_luminance": 0.027365958647216755
+    },
+    "unreal_existing": {
+      "mean_luminance": 0.00026354926480448815,
+      "shell_luminance": 4.671487615388983e-05,
+      "sand_luminance": 0.00031491062394950703
+    }
+  },
+  "pixel_quadrature_check": [
+    {
+      "pixel_xy": [
+        81,
+        60
+      ],
+      "unreal_luminance": 3.909316062927246e-05,
+      "baseline_cpu_luminance": 3.9108583033450714e-05,
+      "refined_cpu_luminance": 3.920922159407167e-05
+    },
+    {
+      "pixel_xy": [
+        112,
+        71
+      ],
+      "unreal_luminance": 5.726755857467651e-05,
+      "baseline_cpu_luminance": 5.728088245797368e-05,
+      "refined_cpu_luminance": 5.692101377812903e-05
+    },
+    {
+      "pixel_xy": [
+        194,
+        113
+      ],
+      "unreal_luminance": 0.0003155301094055176,
+      "baseline_cpu_luminance": 0.0003156485396702092,
+      "refined_cpu_luminance": 0.000309824361186368
+    }
+  ]
+}

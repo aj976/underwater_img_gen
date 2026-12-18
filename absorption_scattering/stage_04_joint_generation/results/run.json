@@ -1,0 +1,35 @@
+{
+  "epoch": 80,
+  "absorption_guard": 0.0024698481196537615,
+  "paired_training": 15,
+  "paired_training_by_type": {
+    "II": 10,
+    "III": 5
+  },
+  "paired_training_ids": [
+    "WH:271.0",
+    "WH:272.0",
+    "WH:276.0",
+    "WH:282.0",
+    "WH:284.0",
+    "WH:286.0",
+    "WH:288.0",
+    "WH:296.0",
+    "WH:299.0",
+    "WH:2280.0",
+    "WH:275.0",
+    "WH:2264.0",
+    "WH:2321.0",
+    "WH:2322.0",
+    "WH:3058.0"
+  ],
+  "original_absorption_test": {
+    "mae": 0.0030981136951595545,
+    "rmse": 0.0073716845363378525
+  },
+  "joint_absorption_test": {
+    "mae": 0.003043436910957098,
+    "rmse": 0.007401734124869108
+  },
+  "source_sha256": "7dd5d5183d3ac6a7c7a3dbd79551c4d4b07ed8af626ceaecd56fedb2055b6aca"
+}

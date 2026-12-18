@@ -1,0 +1,53 @@
+{
+  "equation": "RSUIGM equations 18 and 19 (doi:10.1145/3656473)",
+  "coefficients_source": "Solonenko and Mobley (2015), Tables 5 and 6 (doi:10.1364/AO.54.005392). Kd uses the reference Kd^0 column.",
+  "rgb_wavelengths_nm": [
+    650,
+    550,
+    450
+  ],
+  "coefficients_per_m": {
+    "II": {
+      "a": [
+        0.334,
+        0.0622,
+        0.0241
+      ],
+      "s": [
+        0.27,
+        0.358,
+        0.504
+      ],
+      "kd": [
+        0.393,
+        0.0998,
+        0.0619
+      ]
+    },
+    "III": {
+      "a": [
+        0.336,
+        0.0646,
+        0.0388
+      ],
+      "s": [
+        0.737,
+        0.98,
+        1.38
+      ],
+      "kd": [
+        0.431,
+        0.145,
+        0.122
+      ]
+    }
+  },
+  "nominal_depths_m": [
+    5,
+    10
+  ],
+  "viewing_distance_m": 1,
+  "rsuigm_surface_irradiance": 1,
+  "mitsuba": "Saved CVAE draw 0, area light, 1024 samples per pixel, shared RGB scattering [0.153, 0.173, 0.183] per metre.",
+  "display": "Shared sRGB encoding, without matching exposure across methods."
+}

@@ -1,0 +1,251 @@
+{
+  "sample_counts": {
+    "training": 155,
+    "validation": 29,
+    "test": 46
+  },
+  "frozen_reconstruction_test": {
+    "mae": 0.0030981136951595545,
+    "rmse": 0.0073716845363378525
+  },
+  "types": {
+    "II": {
+      "selected_fitted": "fitted_within_1_shrink_0.5",
+      "validation": {
+        "frozen_standard_normal": {
+          "spectra": 14,
+          "energy_score": 0.00997072458267212,
+          "mean_band_crps": 0.007380024995654821,
+          "median_mae": 0.01009428221732378,
+          "coverage_80_percent": 0.7047970294952393,
+          "mean_80_interval_width": 0.03204469010233879
+        },
+        "pilot_standard_normal": {
+          "spectra": 14,
+          "energy_score": 0.0090009281411767,
+          "mean_band_crps": 0.006517465692013502,
+          "median_mae": 0.008307050913572311,
+          "coverage_80_percent": 0.7564575672149658,
+          "mean_80_interval_width": 0.03567453473806381
+        },
+        "fitted_within_0_shrink_0.05": {
+          "spectra": 14,
+          "energy_score": 0.008445867337286472,
+          "mean_band_crps": 0.006091064773499966,
+          "median_mae": 0.008063950575888157,
+          "coverage_80_percent": 0.8154981732368469,
+          "mean_80_interval_width": 0.03445015475153923
+        },
+        "fitted_within_0_shrink_0.25": {
+          "spectra": 14,
+          "energy_score": 0.008360693231225014,
+          "mean_band_crps": 0.006022181827574968,
+          "median_mae": 0.00806958507746458,
+          "coverage_80_percent": 0.8044280409812927,
+          "mean_80_interval_width": 0.03306478261947632
+        },
+        "fitted_within_0_shrink_0.5": {
+          "spectra": 14,
+          "energy_score": 0.008303511887788773,
+          "mean_band_crps": 0.005973196122795343,
+          "median_mae": 0.008075530640780926,
+          "coverage_80_percent": 0.7896679043769836,
+          "mean_80_interval_width": 0.03139933571219444
+        },
+        "fitted_within_0.5_shrink_0.05": {
+          "spectra": 14,
+          "energy_score": 0.008401907049119473,
+          "mean_band_crps": 0.006058572791516781,
+          "median_mae": 0.008071096614003181,
+          "coverage_80_percent": 0.8154981732368469,
+          "mean_80_interval_width": 0.034216079860925674
+        },
+        "fitted_within_0.5_shrink_0.25": {
+          "spectra": 14,
+          "energy_score": 0.008349153213202953,
+          "mean_band_crps": 0.006014492828398943,
+          "median_mae": 0.008075044490396976,
+          "coverage_80_percent": 0.8118081092834473,
+          "mean_80_interval_width": 0.03296232223510742
+        },
+        "fitted_within_0.5_shrink_0.5": {
+          "spectra": 14,
+          "energy_score": 0.00830064993351698,
+          "mean_band_crps": 0.00597189599648118,
+          "median_mae": 0.00807791855186224,
+          "coverage_80_percent": 0.7933579087257385,
+          "mean_80_interval_width": 0.03132885694503784
+        },
+        "fitted_within_1_shrink_0.05": {
+          "spectra": 14,
+          "energy_score": 0.008386840112507343,
+          "mean_band_crps": 0.006049011368304491,
+          "median_mae": 0.00807710736989975,
+          "coverage_80_percent": 0.8228782415390015,
+          "mean_80_interval_width": 0.034127090126276016
+        },
+        "fitted_within_1_shrink_0.25": {
+          "spectra": 14,
+          "energy_score": 0.008342861197888851,
+          "mean_band_crps": 0.006011065095663071,
+          "median_mae": 0.008078175596892834,
+          "coverage_80_percent": 0.8154981732368469,
+          "mean_80_interval_width": 0.03288174048066139
+        },
+        "fitted_within_1_shrink_0.5": {
+          "spectra": 14,
+          "energy_score": 0.008299068547785282,
+          "mean_band_crps": 0.005971567239612341,
+          "median_mae": 0.008080287836492062,
+          "coverage_80_percent": 0.8044280409812927,
+          "mean_80_interval_width": 0.03129555284976959
+        }
+      },
+      "test": {
+        "frozen_standard_normal": {
+          "spectra": 27,
+          "energy_score": 0.012218238785862923,
+          "mean_band_crps": 0.008628937415778637,
+          "median_mae": 0.0113839665427804,
+          "coverage_80_percent": 0.6938369870185852,
+          "mean_80_interval_width": 0.0335640050470829
+        },
+        "pilot_standard_normal": {
+          "spectra": 27,
+          "energy_score": 0.011828791350126266,
+          "mean_band_crps": 0.008260409347712994,
+          "median_mae": 0.010932478122413158,
+          "coverage_80_percent": 0.7296222448348999,
+          "mean_80_interval_width": 0.03681764006614685
+        },
+        "selected_fitted": {
+          "spectra": 27,
+          "energy_score": 0.011739454232156277,
+          "mean_band_crps": 0.008125395514070988,
+          "median_mae": 0.011123867705464363,
+          "coverage_80_percent": 0.8389661908149719,
+          "mean_80_interval_width": 0.03262936696410179
+        }
+      }
+    },
+    "III": {
+      "selected_fitted": "fitted_within_0_shrink_0.05",
+      "validation": {
+        "frozen_standard_normal": {
+          "spectra": 15,
+          "energy_score": 0.008972316049039364,
+          "mean_band_crps": 0.0071195014752447605,
+          "median_mae": 0.009934973903000355,
+          "coverage_80_percent": 0.8612099885940552,
+          "mean_80_interval_width": 0.038640961050987244
+        },
+        "pilot_standard_normal": {
+          "spectra": 15,
+          "energy_score": 0.010201129131019115,
+          "mean_band_crps": 0.008065854199230671,
+          "median_mae": 0.011159776709973812,
+          "coverage_80_percent": 0.836298942565918,
+          "mean_80_interval_width": 0.046360235661268234
+        },
+        "fitted_within_0_shrink_0.05": {
+          "spectra": 15,
+          "energy_score": 0.011617428623139858,
+          "mean_band_crps": 0.009290245361626148,
+          "median_mae": 0.01327462401241064,
+          "coverage_80_percent": 0.8078292012214661,
+          "mean_80_interval_width": 0.047492366284132004
+        },
+        "fitted_within_0_shrink_0.25": {
+          "spectra": 15,
+          "energy_score": 0.01163210067898035,
+          "mean_band_crps": 0.00929190032184124,
+          "median_mae": 0.01316964253783226,
+          "coverage_80_percent": 0.7971529960632324,
+          "mean_80_interval_width": 0.046632781624794006
+        },
+        "fitted_within_0_shrink_0.5": {
+          "spectra": 15,
+          "energy_score": 0.011619039811193943,
+          "mean_band_crps": 0.009270277805626392,
+          "median_mae": 0.013135476969182491,
+          "coverage_80_percent": 0.790035605430603,
+          "mean_80_interval_width": 0.045539479702711105
+        },
+        "fitted_within_0.5_shrink_0.05": {
+          "spectra": 15,
+          "energy_score": 0.011661793105304241,
+          "mean_band_crps": 0.009330973960459232,
+          "median_mae": 0.013160401955246925,
+          "coverage_80_percent": 0.8042704463005066,
+          "mean_80_interval_width": 0.04756029322743416
+        },
+        "fitted_within_0.5_shrink_0.25": {
+          "spectra": 15,
+          "energy_score": 0.011640212498605251,
+          "mean_band_crps": 0.00930281076580286,
+          "median_mae": 0.013144757598638535,
+          "coverage_80_percent": 0.7935943007469177,
+          "mean_80_interval_width": 0.04663717374205589
+        },
+        "fitted_within_0.5_shrink_0.5": {
+          "spectra": 15,
+          "energy_score": 0.01161888800561428,
+          "mean_band_crps": 0.009272816590964794,
+          "median_mae": 0.013129803352057934,
+          "coverage_80_percent": 0.7935943007469177,
+          "mean_80_interval_width": 0.04554705694317818
+        },
+        "fitted_within_1_shrink_0.05": {
+          "spectra": 15,
+          "energy_score": 0.011662635020911694,
+          "mean_band_crps": 0.00933595560491085,
+          "median_mae": 0.013144920580089092,
+          "coverage_80_percent": 0.8007117509841919,
+          "mean_80_interval_width": 0.04757571965456009
+        },
+        "fitted_within_1_shrink_0.25": {
+          "spectra": 15,
+          "energy_score": 0.011641084216535091,
+          "mean_band_crps": 0.0093075567856431,
+          "median_mae": 0.013131852261722088,
+          "coverage_80_percent": 0.7935943007469177,
+          "mean_80_interval_width": 0.046635810285806656
+        },
+        "fitted_within_1_shrink_0.5": {
+          "spectra": 15,
+          "energy_score": 0.011618303135037422,
+          "mean_band_crps": 0.009275098331272602,
+          "median_mae": 0.013130389153957367,
+          "coverage_80_percent": 0.7935943007469177,
+          "mean_80_interval_width": 0.045528966933488846
+        }
+      },
+      "test": {
+        "frozen_standard_normal": {
+          "spectra": 19,
+          "energy_score": 0.012753525748848915,
+          "mean_band_crps": 0.010084825567901134,
+          "median_mae": 0.01440154854208231,
+          "coverage_80_percent": 0.6440678238868713,
+          "mean_80_interval_width": 0.03804514929652214
+        },
+        "pilot_standard_normal": {
+          "spectra": 19,
+          "energy_score": 0.012731878086924553,
+          "mean_band_crps": 0.010130214504897594,
+          "median_mae": 0.013913449831306934,
+          "coverage_80_percent": 0.700564980506897,
+          "mean_80_interval_width": 0.04550344496965408
+        },
+        "selected_fitted": {
+          "spectra": 19,
+          "energy_score": 0.013344102539122105,
+          "mean_band_crps": 0.010681642219424248,
+          "median_mae": 0.014546744525432587,
+          "coverage_80_percent": 0.7146892547607422,
+          "mean_80_interval_width": 0.04692625626921654
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "shared_without_nomad": {
+    "epoch": 80,
+    "initial_validation_mae": 0.0023522363044321537,
+    "selected_validation_mae": 0.002383398124948144,
+    "scattering_training_counts": {
+      "Williamson-Hollins": {
+        "II": 10,
+        "III": 5
+      },
+      "NOMAD": {
+        "II": 0,
+        "III": 0
+      }
+    },
+    "scattering_waves": [
+      412,
+      440,
+      442,
+      470,
+      488,
+      510,
+      532,
+      555,
+      589,
+      620,
+      630,
+      650,
+      671,
+      676,
+      715
+    ],
+    "test_absorption_mae": 0.003073309315368533
+  },
+  "shared_with_nomad": {
+    "epoch": 80,
+    "initial_validation_mae": 0.0023522363044321537,
+    "selected_validation_mae": 0.002388272900134325,
+    "scattering_training_counts": {
+      "Williamson-Hollins": {
+        "II": 10,
+        "III": 5
+      },
+      "NOMAD": {
+        "II": 10,
+        "III": 16
+      }
+    },
+    "scattering_waves": [
+      412,
+      440,
+      442,
+      470,
+      488,
+      510,
+      532,
+      555,
+      589,
+      620,
+      630,
+      650,
+      671,
+      676,
+      715
+    ],
+    "test_absorption_mae": 0.003062726464122534
+  },
+  "dataset_sha256": "c4902c0761a30b062988a87322f38fab4700b4d555601ab59239b77dad607bf7",
+  "absorption_source_sha256": "7dd5d5183d3ac6a7c7a3dbd79551c4d4b07ed8af626ceaecd56fedb2055b6aca"
+}
